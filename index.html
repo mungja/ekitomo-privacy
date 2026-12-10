@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>에키토모 개인정보 처리방침</title>
+  <style>
+    :root { color-scheme: light dark; --ink: #191F28; --ink2: #4E5968; --bg: #F2F4F6; --card: #FFFFFF; --hair: #E5E8EB; --blue: #3182F6; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #F2F4F6; --ink2: #B0B8C1; --bg: #17171C; --card: #202027; --hair: #2C2C35; } }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Hiragino Sans", "Malgun Gothic", sans-serif; }
+    main { max-width: 680px; margin: 0 auto; padding: 28px 20px 56px; }
+    input[name="lang"] { position: absolute; opacity: 0; pointer-events: none; }
+    .tabs { display: inline-flex; gap: 6px; padding: 4px; background: var(--card); border-radius: 12px; margin-bottom: 20px; border: 1px solid var(--hair); }
+    .tabs label { padding: 6px 12px; border-radius: 8px; font-size: 14px; font-weight: 600; color: var(--ink2); cursor: pointer; user-select: none; }
+    #lang-ko:checked ~ .tabs label[for="lang-ko"],
+    #lang-en:checked ~ .tabs label[for="lang-en"],
+    #lang-ja:checked ~ .tabs label[for="lang-ja"] { background: var(--blue); color: #FFFFFF; }
+    .panel { display: none; }
+    #lang-ko:checked ~ .panel-ko,
+    #lang-en:checked ~ .panel-en,
+    #lang-ja:checked ~ .panel-ja { display: block; }
+    h1 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 4px; }
+    .updated { color: var(--ink2); font-size: 14px; margin: 0 0 20px; }
+    .intro { color: var(--ink2); }
+    .card { background: var(--card); border-radius: 18px; overflow: hidden; margin-top: 16px; }
+    section { padding: 16px 20px; border-top: 1px solid var(--hair); }
+    section:first-child { border-top: 0; }
+    h2 { font-size: 17px; margin: 0 0 4px; }
+    p { margin: 0; color: var(--ink2); }
+    a { color: var(--blue); }
+  </style>
+</head>
+<body>
+  <main>
+    <input type="radio" name="lang" id="lang-ko" checked>
+    <input type="radio" name="lang" id="lang-en">
+    <input type="radio" name="lang" id="lang-ja">
+    <nav class="tabs" aria-label="Language">
+      <label for="lang-ko">한국어</label>
+      <label for="lang-en">English</label>
+      <label for="lang-ja">日本語</label>
+    </nav>
+      <article class="panel panel-ko" lang="ko">
+        <h1>에키토모 개인정보 처리방침</h1>
+        <p class="updated">고친 날 2026-12-10</p>
+        <p class="intro">에키토모는 도쿄 지하철에서 탈 열차를 찾고, 내릴 역 전에 깨워 주는 앱입니다. 이 문서는 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
+        <div class="card">
+        <section>
+          <h2>1. 모으는 개인정보 없음</h2>
+          <p>에키토모는 계정이 없습니다. 이용자의 개인정보를 모으거나 다른 회사와 나누지 않습니다. 광고·분석·충돌 보고 도구도 넣지 않았습니다. 인터넷으로 보내는 것은 아래 '실시간 운행 정보'뿐입니다.</p>
+        </section>
+        <section>
+          <h2>2. 실시간 운행 정보</h2>
+          <p>앱을 열어 둔 동안 지연·운행 중단과 탄 열차의 위치를 보여 주려고, 노선(예: 긴자선)과 고른 열차 번호만 에키토모의 중계 서버(Cloudflare)로 보냅니다. 중계 서버는 공공교통 오픈데이터센터(ODPT)의 정보를 받아 돌려줄 뿐이며, 위치·기기 정보·이용자를 알아볼 수 있는 값은 받지도 저장하지도 않습니다. 인터넷 통신에는 IP 주소가 쓰이며, 중계 서버는 지나친 요청을 막으려고 IP 주소별 요청 수를 잠깐 셀 뿐 저장하지 않습니다. 서버를 운영하는 Cloudflare 는 자체 방침에 따라 접속 기록을 처리할 수 있습니다. 인터넷이 없어도 시간표 안내는 그대로 됩니다.</p>
+        </section>
+        <section>
+          <h2>3. 이 폰에만 저장하는 것</h2>
+          <p>저장한 경로, 숙소로 정한 역, 최근에 찾은 역, 최근 조회한 교통카드 잔액, 앱 설정. 앱 안의 저장 공간에만 있고, 폰의 자동 백업에도 넣지 않습니다. 앱을 지우거나 폰 설정에서 앱 데이터를 지우면 모두 사라집니다.</p>
+        </section>
+        <section>
+          <h2>4. 위치</h2>
+          <p>'가까운 역 찾기'를 누를 때만 위치 권한을 묻습니다. 받은 위치는 폰 안에서 가까운 역을 찾는 데 한 번 쓰고 저장하거나 보내지 않습니다. 위치는 안드로이드 위치 서비스에서 받으며, 그 서비스의 처리는 해당 제공자(Google 등)의 방침을 따릅니다.</p>
+        </section>
+        <section>
+          <h2>5. NFC (교통카드 잔액 조회)</h2>
+          <p>사용자가 교통카드 잔액 조회를 열었을 때만 기기의 NFC로 실물 카드(Suica·PASMO·ICOCA 등)의 잔액과 최근 이용 내역을 폰 안에서 읽습니다. 카드 정보는 외부 서버로 보내지 않습니다.</p>
+        </section>
+        <section>
+          <h2>6. 알림·알람</h2>
+          <p>내릴 역 전에 깨우는 알람과 진행 알림은 폰 안에서 예약됩니다. 알림 내용은 밖으로 나가지 않습니다.</p>
+        </section>
+        <section>
+          <h2>7. 아동</h2>
+          <p>어린이를 대상으로 한 앱이 아니며, 어린이의 정보를 모으지 않습니다.</p>
+        </section>
+        <section>
+          <h2>8. 바뀔 때</h2>
+          <p>다루는 정보가 바뀌면 이 방침을 먼저 고치고 앱과 스토어에 알립니다.</p>
+        </section>
+        </div>
+        <div class="card">
+        <section>
+          <h2>문의</h2>
+          <p><a href="mailto:mungja.dev@gmail.com">mungja.dev@gmail.com</a></p>
+        </section>
+        </div>
+      </article>
+      <article class="panel panel-en" lang="en">
+        <h1>EkiTomo Privacy Policy</h1>
+        <p class="updated">Last updated 2026-12-10</p>
+        <p class="intro">EkiTomo is an app that helps you find the train to take on the Tokyo subway and wakes you before your stop. This document explains what information the app handles and how.</p>
+        <div class="card">
+        <section>
+          <h2>1. No personal information collected</h2>
+          <p>EkiTomo has no accounts. It does not collect users' personal information or share it with other companies. No advertising, analytics or crash-reporting tools are included. The only thing sent over the internet is described under 'Real-time service information' below.</p>
+        </section>
+        <section>
+          <h2>2. Real-time service information</h2>
+          <p>While the app is open, to show delays, suspensions and the position of the train you boarded, it sends only the line (e.g. Ginza Line) and the number of the train you chose to EkiTomo's relay server (Cloudflare). The relay server only fetches and returns information from the Public Transportation Open Data Center (ODPT); it neither receives nor stores your location, device information or anything that identifies you. Internet communication uses your IP address; the relay server briefly counts requests per IP address to block excessive use and does not store it. Cloudflare, which runs the server, may process access logs under its own policies. Timetable guidance keeps working without the internet.</p>
+        </section>
+        <section>
+          <h2>3. Stored only on this phone</h2>
+          <p>Your saved routes, the station you set as your stay, recently searched stations, your last checked IC card balance, and app settings. These are kept only in the app's own storage and are not included in your phone's automatic backup either. They are all deleted if you uninstall the app or clear the app's data in your phone's settings.</p>
+        </section>
+        <section>
+          <h2>4. Location</h2>
+          <p>The app asks for location permission only when you tap 'Find nearby stations'. The location it receives is used once, on the phone, to find nearby stations, and is neither stored nor sent anywhere. Location is obtained from Android location services, and how those services handle it is governed by the policies of their provider (such as Google).</p>
+        </section>
+        <section>
+          <h2>5. NFC (IC card balance check)</h2>
+          <p>Only when you open the IC card balance screen does the phone's NFC read the balance and recent trips of a physical transit card (Suica, PASMO, ICOCA, etc.) locally on the device. Card data is never sent to external servers.</p>
+        </section>
+        <section>
+          <h2>6. Notifications and alarms</h2>
+          <p>The wake-up alarm before your stop and the progress notifications are scheduled on the phone. Notification content does not leave the phone.</p>
+        </section>
+        <section>
+          <h2>7. Children</h2>
+          <p>EkiTomo is not directed at children and does not collect children's information.</p>
+        </section>
+        <section>
+          <h2>8. Changes</h2>
+          <p>If the information we handle changes, we will update this policy first and announce the change in the app and on the store.</p>
+        </section>
+        </div>
+        <div class="card">
+        <section>
+          <h2>Contact</h2>
+          <p><a href="mailto:mungja.dev@gmail.com">mungja.dev@gmail.com</a></p>
+        </section>
+        </div>
+      </article>
+      <article class="panel panel-ja" lang="ja">
+        <h1>エキトモ プライバシーポリシー</h1>
+        <p class="updated">更新日 2026-12-10</p>
+        <p class="intro">エキトモは、東京の地下鉄で乗る電車を探し、降りる駅の前にアラームで起こすアプリです。この文書では、アプリがどのような情報をどのように扱うかを説明します。</p>
+        <div class="card">
+        <section>
+          <h2>1. 収集する個人情報はありません</h2>
+          <p>エキトモにはアカウントがありません。利用者の個人情報を収集したり、他社と共有したりすることはありません。広告・分析・クラッシュレポートのツールも組み込んでいません。インターネットで送信するのは、下記「リアルタイム運行情報」のものだけです。</p>
+        </section>
+        <section>
+          <h2>2. リアルタイム運行情報</h2>
+          <p>アプリを開いている間、遅延・運転見合わせと乗った電車の位置を表示するため、路線（例：銀座線）と選んだ列車番号だけをエキトモの中継サーバー（Cloudflare）に送信します。中継サーバーは公共交通オープンデータセンター（ODPT）の情報を取得して返すだけで、位置情報・端末情報・利用者を識別できる値は受け取らず、保存もしません。インターネット通信にはIPアドレスが使われます。中継サーバーは過度なリクエストを防ぐためにIPアドレスごとのリクエスト数を一時的に数えるだけで、保存はしません。サーバーを運営するCloudflareは、同社のポリシーに従ってアクセス記録を処理することがあります。インターネットがなくても時刻表の案内はそのまま使えます。</p>
+        </section>
+        <section>
+          <h2>3. このスマートフォンにだけ保存するもの</h2>
+          <p>保存した経路、宿泊先に設定した駅、最近検索した駅、最後に確認したICカード残高、アプリの設定。これらはアプリ内の保存領域にだけあり、端末の自動バックアップにも含めません。アプリを削除するか、端末の設定でアプリのデータを消去すると、すべて消えます。</p>
+        </section>
+        <section>
+          <h2>4. 位置情報</h2>
+          <p>「近くの駅を探す」を押したときにだけ、位置情報の権限を求めます。取得した位置情報は、端末内で近くの駅を探すために一度だけ使い、保存も送信もしません。位置情報はAndroidの位置情報サービスから取得し、そのサービスでの取り扱いは提供元（Googleなど）のポリシーに従います。</p>
+        </section>
+        <section>
+          <h2>5. NFC（交通系ICカード残高確認）</h2>
+          <p>ユーザーがICカード残高確認を開いたときにのみ、端末のNFCで物理カード（Suica・PASMO・ICOCAなど）の残高と利用履歴を端末内で読み取ります。カード情報が外部サーバーへ送信されることはありません。</p>
+        </section>
+        <section>
+          <h2>6. 通知・アラーム</h2>
+          <p>降りる駅の前に起こすアラームと進行状況の通知は、端末内で予約されます。通知の内容が外部に送信されることはありません。</p>
+        </section>
+        <section>
+          <h2>7. お子さまについて</h2>
+          <p>エキトモはお子さまを対象としたアプリではなく、お子さまの情報を収集しません。</p>
+        </section>
+        <section>
+          <h2>8. 変更について</h2>
+          <p>取り扱う情報が変わる場合は、先にこのポリシーを改定し、アプリとストアでお知らせします。</p>
+        </section>
+        </div>
+        <div class="card">
+        <section>
+          <h2>お問い合わせ</h2>
+          <p><a href="mailto:mungja.dev@gmail.com">mungja.dev@gmail.com</a></p>
+        </section>
+        </div>
+      </article>
+  </main>
+</body>
+</html>
